@@ -2794,6 +2794,11 @@
         "value": "rgba(207, 4, 4, 0.50)",
         "type": "color",
         "description": "use for deny label in cashbox transactions"
+      },
+      "additional": {
+        "value": "rgba(225,225,225,0.08)",
+        "type": "color",
+        "description": "use for extra labels"
       }
     },
     "timer": {
